@@ -1,5 +1,5 @@
 ## hi!! my name is aslı and i'm a 2nd year CS student at bilkent university
-<img width="736" height="736" alt="𝘬𝘪𝘢𝘯𝘢 · 𝘩𝘰𝘯𝘬𝘢𝘪" src="https://github.com/user-attachments/assets/ba7fca4d-2d67-4ab9-b7ef-6deeb98f68a7" />
+<img width="300" height="300" alt="𝘬𝘪𝘢𝘯𝘢 · 𝘩𝘰𝘯𝘬𝘢𝘪" src="https://github.com/user-attachments/assets/ba7fca4d-2d67-4ab9-b7ef-6deeb98f68a7" />
 
 
 <!--
